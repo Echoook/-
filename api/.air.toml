@@ -1,0 +1,12 @@
+# .air.toml
+root = "."
+tmp_dir = "tmp"
+include_ext = ["go"]
+exclude_dir = ["tmp", "vendor", "node_modules", "data"]
+
+[build]
+  cmd = "go build -o tmp/main ./cmd"
+  bin = "tmp/main"
+
+[log]
+  color = "auto"
